@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="StreamFlix — votre plateforme de streaming : films populaires, recommandations et nouveautés." />
+  <title>StreamFlix — Accueil</title>
+  <link rel="preload" as="image" href="images/films/inception.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="/streamflix/images/logo.png" alt="Logo StreamFlix" width="150" height="100" />
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul class="main-nav">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="series.html">Séries</a></li>
+          <li><a href="maliste.html">Ma Liste</a></li>
+        </ul>
+      </nav>
+
+      <div class="user-area">
+        <form role="search" action="recherche.html" method="get" class="search-form">
+          <label for="q" class="sr-only">Rechercher des films ou des séries</label>
+          <input id="q" name="q" type="search" placeholder="Rechercher…" />
+          <button type="submit">Rechercher</button>
+        </form>
+
+        <div class="auth-links">
+          <a href="inscription.html" class="btn-primary">S’inscrire</a>
+          <a href="connexion.html" class="btn-secondary">Se connecter</a>
+          <!-- Si tu veux un menu profil plus tard -->
+          <!-- <button type="button" aria-haspopup="menu" aria-expanded="false">Mon profil</button> -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1" role="main">
+    <h1 class="sr-only">Bienvenue sur StreamFlix</h1>
+
+    <!-- HERO : Film en vedette -->
+    <section class="hero" aria-labelledby="vedette-title">
+      <div class="hero-content">
+        <h2 id="vedette-title">Le film en vedette</h2>
+
+        <img
+          src="images/films/inception.webp"
+          alt="Affiche du film Inception"
+          class="hero-background"
+        />
+
+        <h3 id="hero-title">Inception</h3>
+        <p>
+          Un voleur qui s'infiltre dans les rêves des autres pour voler leurs
+          secrets découvre qu'il doit réaliser l'impossible : planter une idée
+          plutôt que de la voler.
+        </p>
+
+        <div class="movie-meta">
+          <time datetime="2010">2010</time> •
+          <time datetime="PT2H28M">2h28</time> •
+          <span>4.5/5</span> •
+          <span>Sci-Fi, Thriller</span>
+        </div>
+
+        <div class="hero-buttons">
+          <button type="button" aria-label="Lecture du film Inception">Lecture</button>
+          <button type="button" aria-label="Plus d’informations sur Inception">Plus d’infos</button>
+          <button type="button" aria-label="Ajouter Inception à ma liste">+ Ma Liste</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENDANCES -->
+    <section aria-labelledby="trending-title">
+      <h2 id="trending-title">Tendances actuelles</h2>
+
+      <div class="movie-grid">
+        <article class="movie-card">
+          <h3>The Dark Knight</h3>
+          <div class="movie-meta">
+            <time datetime="2008">2008</time> •
+            <time datetime="PT2H32M">2h32</time> •
+            <span>4.8/5</span>
+          </div>
+          <p class="genres">Action, Crime, Drama</p>
+          <div class="card-actions">
+            <button type="button" aria-label="Lecture de The Dark Knight">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>Interstellar</h3>
+          <div class="movie-meta">
+            <time datetime="2014">2014</time> •
+            <time datetime="PT2H49M">2h49</time> •
+            <span>4.7/5</span>
+          </div>
+          <p class="genres">Sci-Fi, Drama</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>Pulp Fiction</h3>
+          <div class="movie-meta">
+            <time datetime="1994">1994</time> •
+            <time datetime="PT2H34M">2h34</time> •
+            <span>4.6/5</span>
+          </div>
+          <p class="genres">Crime, Drama</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RECOMMANDÉS -->
+    <section aria-labelledby="recommended-title">
+      <h2 id="recommended-title">Recommandés pour vous</h2>
+
+      <div class="movie-grid">
+        <article class="movie-card">
+          <h3>Inception</h3>
+          <div class="movie-meta">
+            <time datetime="2010">2010</time> •
+            <time datetime="PT2H28M">2h28</time> •
+            <span>4.5/5</span>
+          </div>
+          <p class="genres">Sci-Fi, Thriller</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>The Matrix</h3>
+          <div class="movie-meta">
+            <time datetime="1999">1999</time> •
+            <time datetime="PT2H16M">2h16</time> •
+            <span>4.5/5</span>
+          </div>
+          <p class="genres">Action, Sci-Fi</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>Forrest Gump</h3>
+          <div class="movie-meta">
+            <time datetime="1994">1994</time> •
+            <time datetime="PT2H22M">2h22</time> •
+            <span>4.4/5</span>
+          </div>
+          <p class="genres">Drama, Romance</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NOUVEAUTÉS -->
+    <section aria-labelledby="new-releases-title">
+      <h2 id="new-releases-title">Nouveautés</h2>
+
+      <div class="movie-grid">
+        <article class="movie-card">
+          <h3>Interstellar</h3>
+          <div class="movie-meta">
+            <time datetime="2014">2014</time> •
+            <time datetime="PT2H49M">2h49</time> •
+            <span>4.7/5</span>
+          </div>
+          <p class="genres">Sci-Fi, Drama</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>The Dark Knight</h3>
+          <div class="movie-meta">
+            <time datetime="2008">2008</time> •
+            <time datetime="PT2H32M">2h32</time> •
+            <span>4.8/5</span>
+          </div>
+          <p class="genres">Action, Crime, Drama</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <h3>Inception</h3>
+          <div class="movie-meta">
+            <time datetime="2010">2010</time> •
+            <time datetime="PT2H28M">2h28</time> •
+            <span>4.5/5</span>
+          </div>
+          <p class="genres">Sci-Fi, Thriller</p>
+          <div class="card-actions">
+            <button type="button">Lecture</button>
+            <button type="button">Plus d’infos</button>
+            <button type="button">+ Ma Liste</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <h2>Liens utiles</h2>
+        <ul>
+          <li><a href="aide.html">Aide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="conditions.html">Conditions d’utilisation</a></li>
+        </ul>
+      </div>
+
+      <div class="social-links">
+        <h2>Suivez-nous</h2>
+        <ul>
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        </ul>
+      </div>
+
+      <div class="legal">
+        <p>&copy; 2025 Streamflix. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
