@@ -1,0 +1,4 @@
+/* scss/base/_reset.scss */
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; display: block; }
+button:focus { outline: none; }
