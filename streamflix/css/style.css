@@ -1,17 +1,30 @@
-/* Error: Can't find stylesheet to import.
- *   ,
- * 4 | @use "./vendors/bootstrap-custom" as *;
- *   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
- *   '
- *   scss\style.scss 4:1  root stylesheet */
-
-body::before {
-  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
-      "Droid Sans Mono", monospace, monospace;
-  white-space: pre;
-  display: block;
-  padding: 1em;
-  margin-bottom: 1em;
-  border-bottom: 2px solid black;
-  content: "Error: Can't find stylesheet to import.\a   \2577 \a 4 \2502  @use \"./vendors/bootstrap-custom\" as *;\d\a   \2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\a   \2575 \a   scss\\style.scss 4:1  root stylesheet";
+/* scss/vendors/_bootstrap-custom.scss */
+:root {
+  --bs-primary: #e50914;
+  --bs-secondary: #564d4d;
+  --bs-body-font-family: Netflix Sans, Helvetica Neue, sans-serif;
+  --bs-body-bg: #221f1f;
+  --bs-body-color: #ffffff;
+  --bs-border-radius: 0.75rem;
 }
+
+:root[data-bs-theme=dark] {
+  --bs-body-bg: #221f1f;
+  --bs-body-color: #ffffff;
+}
+
+/* scss/base/_reset.scss */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button:focus {
+  outline: none;
+}
+
+/*# sourceMappingURL=style.css.map */

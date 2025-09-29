@@ -1,7 +1,6 @@
-/* scss/style.scss */
 @use "./utils/variables" as *;
 @use "./utils/mixins" as *;
-@use "./vendors/bootstrap-custom" as *;
+@use "./vendors/_bootstrap-custom.scss" as *;
 
 @use "./base/reset";
 @use "./base/typography";
