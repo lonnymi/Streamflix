@@ -1,0 +1,13 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+body { font-family: $font-primary; font-size: $font-size-base; }
+.lead { color: $text-muted; }
+h1, .display-5 { @include fluid-type(1.75rem, 3rem); line-height: 1.1; }
+
+.visually-hidden-focusable { @include visually-hidden; }
+.visually-hidden-focusable:focus,
+.visually-hidden-focusable:active {
+  position: static !important; width:auto; height:auto; margin:0; clip:auto; white-space:normal;
+}
+

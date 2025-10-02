@@ -1,0 +1,10 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+.card .btn { transition: $transition-base; }
+.card .btn:focus { @include focus-ring; }
+
+.card-img-top { object-fit: cover; height: 260px; }
+@include respond-to(lg) {
+  .card-img-top { height: 320px; }
+}

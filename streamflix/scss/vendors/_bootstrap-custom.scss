@@ -1,0 +1,15 @@
+
+:root {
+  --bs-primary: #e50914;
+  --bs-secondary: #564d4d;
+  --bs-body-font-family: Netflix Sans, Helvetica Neue, sans-serif;
+  --bs-body-bg: #221f1f;
+  --bs-body-color: #ffffff;
+  --bs-border-radius: .75rem;
+  --bs-link-color: #0071eb;
+}
+
+:root[data-bs-theme="dark"] {
+  --bs-body-bg: #221f1f;
+  --bs-body-color: #ffffff;
+}
