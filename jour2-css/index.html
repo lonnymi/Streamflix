@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StreamFlix — Accueil</title>
+  <meta name="description" content="StreamFlix : films et séries en streaming. Découvrez les tendances, nos recommandations et les nouveautés." />
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  <link rel="canonical" href="/" />
+  
+  <!-- SEO Open Graph -->
+  <meta property="og:title" content="StreamFlix — Accueil" />
+  <meta property="og:description" content="Films et séries en streaming. Tendances, recommandations et nouveautés." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/hero-bg.jpg" />
+
+  <!-- Styles à venir -->
+  <link rel="stylesheet" href="/jour2-css/css/style.css" />
+
+  <!-- Données structurées : WebSite + SearchAction -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "StreamFlix",
+    "url": "https://example.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://example.com/search?q={query}",
+      "query-input": "required name=query"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Lien d'évitement -->
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- En-tête principal -->
+  <header id="header" role="banner">
+    <div class="header__inner">
+      <a href="#" class="logo" aria-label="Aller à l'accueil StreamFlix">
+        <img src="images/logo.png" alt="Logo StreamFlix" width="120" height="32" />
+      </a>
+
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#" aria-current="page">Accueil</a></li>
+          <li><a href="#films">Films</a></li>
+          <li><a href="#series">Séries</a></li>
+          <li><a href="#ma-liste">Ma Liste</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Formulaire de recherche -->
+        <form role="search" aria-label="Recherche sur StreamFlix" action="/search" method="get">
+          <label for="q" class="visually-hidden">Rechercher un film, une série, un acteur…</label>
+          <input id="q" name="q" type="search" placeholder="Rechercher…" required autocomplete="on" />
+          <button type="submit">Rechercher</button>
+        </form>
+
+        <!-- Menu profil accessible -->
+        <details class="profile-menu">
+          <summary aria-label="Ouvrir le menu profil">Mon profil</summary>
+          <ul aria-label="Menu profil">
+            <li><a href="#">Compte</a></li>
+            <li><a href="#">Paramètres</a></li>
+            <li><a href="#">Se déconnecter</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main id="contenu" tabindex="-1">
+    <h1>StreamFlix</h1>
+
+    <!-- Section Hero : film vedette -->
+    <section id="hero" aria-labelledby="hero-title">
+      <figure class="hero__media">
+        <img src="images/hero-bg.jpg" alt="Affiche d'Inception : paysages urbains pliés, atmosphère de thriller de science-fiction" />
+      </figure>
+      <div class="hero__content">
+        <h2 id="hero-title">Inception</h2>
+        <p>Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.</p>
+        <ul class="hero__meta">
+          <li><time datetime="2010">2010</time></li>
+          <li><time datetime="PT2H28M">2h28</time></li>
+          <li>
+            <meter min="0" max="5" value="4.5" aria-label="Note 4,5 sur 5">4.5/5</meter>
+          </li>
+          <li>Genres : <span>Sci‑Fi</span>, <span>Thriller</span></li>
+        </ul>
+        <div class="hero__cta">
+          <a href="#lecture-inception" class="btn btn-primary" aria-label="Lire Inception">Lecture</a>
+          <a href="#details-inception" class="btn" aria-label="Plus d'informations sur Inception">Plus d'infos</a>
+          <button type="button" class="btn" aria-pressed="false" aria-label="Ajouter Inception à ma liste">+ Ma Liste</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grilles de contenus -->
+    <section id="tendances" aria-labelledby="tendances-titre">
+      <h2 id="tendances-titre">Tendances actuelles</h2>
+      <ul class="film-grid" role="list">
+        <!-- The Dark Knight -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de The Dark Knight">
+              <img src="images/films/dark-knight.jpg" alt="Affiche de The Dark Knight" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">The Dark Knight</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2008" itemprop="datePublished">2008</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H32M" itemprop="duration">2h32</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.8" aria-label="Note 4,8 sur 5">4.8/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.8" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Action, Crime, Drama</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- Interstellar -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Interstellar">
+              <img src="images/films/interstellar.jpg" alt="Affiche d'Interstellar" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Interstellar</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2014" itemprop="datePublished">2014</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H49M" itemprop="duration">2h49</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.7" aria-label="Note 4,7 sur 5">4.7/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.7" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Sci‑Fi, Drama</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- Pulp Fiction -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Pulp Fiction">
+              <img src="images/films/pulp-fiction.jpg" alt="Affiche de Pulp Fiction" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Pulp Fiction</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="1994" itemprop="datePublished">1994</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H34M" itemprop="duration">2h34</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.6" aria-label="Note 4,6 sur 5">4.6/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.6" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Crime, Drama</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="recommandes" aria-labelledby="recommandes-titre">
+      <h2 id="recommandes-titre">Recommandés pour vous</h2>
+      <ul class="film-grid" role="list">
+        <!-- Inception -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Inception">
+              <img src="images/films/inception.jpg" alt="Affiche d'Inception" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Inception</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2010" itemprop="datePublished">2010</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H28M" itemprop="duration">2h28</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.5" aria-label="Note 4,5 sur 5">4.5/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.5" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Sci‑Fi, Thriller</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- The Matrix -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de The Matrix">
+              <img src="images/films/matrix.jpg" alt="Affiche de The Matrix" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">The Matrix</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="1999" itemprop="datePublished">1999</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H16M" itemprop="duration">2h16</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.5" aria-label="Note 4,5 sur 5">4.5/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.5" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Action, Sci‑Fi</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- Forrest Gump -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Forrest Gump">
+              <img src="images/films/forrest-gump.jpg" alt="Affiche de Forrest Gump" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Forrest Gump</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="1994" itemprop="datePublished">1994</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H22M" itemprop="duration">2h22</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.4" aria-label="Note 4,4 sur 5">4.4/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.4" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Drama, Romance</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="nouveautes" aria-labelledby="nouveautes-titre">
+      <h2 id="nouveautes-titre">Nouveautés</h2>
+      <ul class="film-grid" role="list">
+        <!-- Interstellar -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Interstellar (nouveauté)">
+              <img src="images/films/interstellar.jpg" alt="Affiche d'Interstellar" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Interstellar</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2014" itemprop="datePublished">2014</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H49M" itemprop="duration">2h49</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.7" aria-label="Note 4,7 sur 5">4.7/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.7" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Sci‑Fi, Drama</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- The Dark Knight -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de The Dark Knight (nouveauté)">
+              <img src="images/films/dark-knight.jpg" alt="Affiche de The Dark Knight" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">The Dark Knight</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2008" itemprop="datePublished">2008</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H32M" itemprop="duration">2h32</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.8" aria-label="Note 4,8 sur 5">4.8/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.8" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Action, Crime, Drama</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+        <!-- Inception -->
+        <li>
+          <article itemscope itemtype="https://schema.org/Movie">
+            <a href="#" itemprop="url" aria-label="Voir la fiche de Inception (nouveauté)">
+              <img src="images/films/inception.jpg" alt="Affiche d'Inception" itemprop="image" width="300" height="450" />
+            </a>
+            <h3 itemprop="name">Inception</h3>
+            <dl class="meta">
+              <div>
+                <dt>Année</dt>
+                <dd><time datetime="2010" itemprop="datePublished">2010</time></dd>
+              </div>
+              <div>
+                <dt>Durée</dt>
+                <dd><time datetime="PT2H28M" itemprop="duration">2h28</time></dd>
+              </div>
+              <div>
+                <dt>Note</dt>
+                <dd>
+                  <meter min="0" max="5" value="4.5" aria-label="Note 4,5 sur 5">4.5/5</meter>
+                  <span class="sr-only" itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                    <meta itemprop="ratingValue" content="4.5" />
+                    <meta itemprop="bestRating" content="5" />
+                  </span>
+                </dd>
+              </div>
+              <div>
+                <dt>Genres</dt>
+                <dd itemprop="genre">Sci‑Fi, Thriller</dd>
+              </div>
+            </dl>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Formulaire d'inscription -->
+    <section id="inscription" aria-labelledby="inscription-titre">
+      <h2 id="inscription-titre">Inscription</h2>
+      <p>Créez un compte pour personnaliser vos recommandations et créer votre liste.</p>
+      <form action="/signup" method="post">
+        <fieldset>
+          <legend>Vos informations</legend>
+          <div class="form-row">
+            <label for="email">Adresse e‑mail</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="vous@exemple.com" />
+          </div>
+          <div class="form-row">
+            <label for="password">Mot de passe</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="pwd-help" />
+            <small id="pwd-help">Au moins 8 caractères.</small>
+          </div>
+          <div class="form-row">
+            <label for="password2">Confirmez le mot de passe</label>
+            <input id="password2" name="password2" type="password" autocomplete="new-password" minlength="8" required />
+          </div>
+          <div class="form-row">
+            <label for="newsletter">S'abonner à la newsletter</label>
+            <input id="newsletter" name="newsletter" type="checkbox" />
+          </div>
+          <div class="form-row">
+            <input id="cgu" name="cgu" type="checkbox" required />
+            <label for="cgu">J'accepte les <a href="#">conditions d'utilisation</a>.</label>
+          </div>
+          <button type="submit">Créer mon compte</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer id="footer" role="contentinfo">
+    <nav aria-label="Liens utiles">
+      <ul>
+        <li><a href="#">Aide</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Mentions légales</a></li>
+        <li><a href="#">Conditions d'utilisation</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Réseaux sociaux">
+      <ul>
+        <li><a href="#" aria-label="StreamFlix sur X">X</a></li>
+        <li><a href="#" aria-label="StreamFlix sur Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="StreamFlix sur YouTube">YouTube</a></li>
+      </ul>
+    </nav>
+    <p>&copy; <span id="year">2025</span> StreamFlix. Tous droits réservés.</p>
+  </footer>
+
+  <!-- Scripts à venir -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
